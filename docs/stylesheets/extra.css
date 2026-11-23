@@ -1,0 +1,139 @@
+/* SAP Blue brand palette */
+:root {
+  --brand-accent: #0070F2;
+  --md-primary-fg-color: #0070F2;
+  --md-primary-fg-color--light: #4DB1FF;
+  --md-primary-fg-color--dark: #0057D2;
+  --md-accent-fg-color: #0070F2;
+}
+
+/* White header — matches aaz-docs style */
+.md-header {
+  background-color: #ffffff !important;
+  color: #1a1a1a !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.md-header__title {
+  color: #1a1a1a !important;
+}
+
+.md-header__button {
+  color: #1a1a1a !important;
+}
+
+.md-header__button:hover {
+  color: #0070F2 !important;
+}
+
+/* Search box */
+.md-search__input {
+  background-color: #f5f6f7 !important;
+  color: #1a1a1a !important;
+}
+
+.md-search__icon {
+  color: #475E75 !important;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+}
+
+.hero__logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.hero__logo {
+  height: 48px !important;
+  width: auto !important;
+  max-height: 48px !important;
+}
+
+.hero__title {
+  color: #0070F2;
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.hero__subtitle {
+  color: #475E75;
+  font-size: 1.1rem;
+  margin-top: 0.4rem;
+}
+
+.hero__buttons {
+  margin-top: 1.5rem;
+}
+
+.hero__button {
+  display: inline-block;
+  margin: 0.4rem 0.5rem;
+  padding: 0.65rem 1.8rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.hero__button--primary {
+  background: #0070F2;
+  color: #fff !important;
+  border: 1.5px solid #0070F2;
+}
+
+.hero__button--primary:hover {
+  background: #0057D2;
+  border-color: #0057D2;
+  color: #fff !important;
+}
+
+.hero__button--secondary {
+  background: transparent;
+  border: 1.5px solid #475E75;
+  color: #475E75 !important;
+}
+
+.hero__button--secondary:hover {
+  border-color: #0070F2;
+  color: #0070F2 !important;
+}
+
+/* Step list styling for hands-on pages */
+.steps ol {
+  counter-reset: step;
+  list-style: none;
+  padding: 0;
+}
+
+.steps ol > li {
+  counter-increment: step;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.steps ol > li::before {
+  content: counter(step);
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  background: #0070F2;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-top: 0.1rem;
+}

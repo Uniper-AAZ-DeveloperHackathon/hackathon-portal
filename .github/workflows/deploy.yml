@@ -1,0 +1,31 @@
+name: Deploy Portal
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'hackathon-portal/**'
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+          cache: pip
+          cache-dependency-path: hackathon-portal/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+        working-directory: hackathon-portal
+
+      - name: Deploy to GitHub Pages
+        run: mkdocs gh-deploy --force
+        working-directory: hackathon-portal
